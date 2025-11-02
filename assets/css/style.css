@@ -1,0 +1,52 @@
+
+:root{
+  --accent:#0b6cff;
+  --accent2:#0b8a3e;
+  --muted:#475569;
+  --bg:#f7fbff;
+  --card:#ffffff;
+  --radius:12px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#0f1720;line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:28px}
+.site-header{position:sticky;top:0;background:rgba(255,255,255,0.95);backdrop-filter:blur(6px);border-bottom:1px solid #e6f0fa;z-index:60}
+.header-grid{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;font-size:22px;color:var(--accent);text-decoration:none}
+.nav{display:flex;gap:12px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;font-size:15px}
+.btn{background:var(--accent2);color:#fff;padding:10px 16px;border-radius:10px;border:none;cursor:pointer;text-decoration:none;font-weight:600}
+.btn-ghost{background:transparent;border:1px dashed #e6f0ec;color:var(--accent);padding:8px 12px;border-radius:8px}
+.mobile-menu{display:none}
+.hero{position:relative;padding:60px 0;min-height:520px;overflow:hidden;border-bottom-left-radius:20px;border-bottom-right-radius:20px}
+.hero-slideshow{position:absolute;inset:0;background-size:cover;background-position:center;transition:opacity 1s ease-in-out;z-index:0}
+.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease-in-out}
+.hero-slide.visible{opacity:1}
+.hero-inner{position:relative;z-index:2;display:flex;gap:28px;align-items:center}
+.hero-content{flex:1;color:#fff;padding:40px}
+.hero-content h1{font-size:42px;margin-bottom:12px;color:#063; text-shadow:0 6px 18px rgba(0,0,0,0.35)}
+.hero-content p{font-size:18px;color:#044;max-width:650px}
+.hero-card{width:260px;background:linear-gradient(180deg,#fff,#f8fff9);padding:20px;border-radius:12px;color:#04401f}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:0 8px 24px rgba(15,23,42,0.06);padding:18px}
+.quiz .form-card{display:flex;flex-direction:column;gap:12px}
+.q select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef0}
+.form-actions{display:flex;gap:8px;justify-content:flex-start;margin-top:8px}
+.result{margin-top:12px;padding:12px;background:#f0fff5;border-left:4px solid var(--accent2);border-radius:8px}
+.roadmap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px}
+.roadmap-card ol{padding-left:18px}
+.college-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.college-item{padding:14px;border-radius:10px;background:linear-gradient(180deg,#fff,#f8fff9);border:1px solid #e6f5ec}
+.filter select{padding:10px;border-radius:8px;border:1px solid #e6eef0}
+.site-footer{padding:20px 0;margin-top:28px;color:var(--muted)}
+.footer-grid{display:flex;justify-content:space-between;align-items:center}
+.small{font-size:13px;color:var(--muted)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-inner{flex-direction:column;padding:30px}
+  .hero-card{width:100%}
+  .roadmap-grid{grid-template-columns:1fr}
+  .nav{display:none}
+  .mobile-menu{display:block;border:none;background:transparent;font-size:20px}
+}

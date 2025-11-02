@@ -1,0 +1,134 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EduScope — Career Guidance</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="brand" href="#">EduScope</a>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#roadmaps">Roadmaps</a>
+      <a href="#colleges">Colleges</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mobile-menu" id="mobile-toggle" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-slideshow" id="hero-slideshow" aria-hidden="false">
+      <!-- images injected by JS -->
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Discover the right path after 10th & 12th</h1>
+        <p>EduScope helps students choose streams, visualize roadmaps, and find colleges based on interests.</p>
+        <div class="hero-cta">
+          <button id="start-quiz" class="btn btn-primary">Take Quick Quiz</button>
+          <a class="btn btn-ghost" href="#roadmaps">Explore Roadmaps</a>
+        </div>
+      </div>
+      <div class="hero-card card">
+        <h3>Popular Streams</h3>
+        <ul class="small">
+          <li>Science (MPC, BiPC)</li>
+          <li>Commerce</li>
+          <li>Arts & Humanities</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" class="container quiz">
+    <h2>Interest Quiz</h2>
+    <p>Answer 6 quick questions to get a recommended stream and top career options.</p>
+    <form id="quiz-form" class="card form-card">
+      <div class="q"><label>1. Do you enjoy working with numbers and logic?<br/>
+      <select id="q1"><option value="0">Select</option><option value="2">Strongly Agree</option><option value="1">Somewhat</option><option value="0">Not Really</option></select></label></div>
+      <div class="q"><label>2. Do you prefer hands-on experiments and lab work?<br/>
+      <select id="q2"><option value="0">Select</option><option value="2">Strongly Agree</option><option value="1">Somewhat</option><option value="0">Not Really</option></select></label></div>
+      <div class="q"><label>3. Are you interested in business and commerce topics?<br/>
+      <select id="q3"><option value="0">Select</option><option value="2">Strongly Agree</option><option value="1">Somewhat</option><option value="0">Not Really</option></select></label></div>
+      <div class="q"><label>4. Do you enjoy creative writing, arts, or design?<br/>
+      <select id="q4"><option value="0">Select</option><option value="2">Strongly Agree</option><option value="1">Somewhat</option><option value="0">Not Really</option></select></label></div>
+      <div class="q"><label>5. Are you curious about computers, coding and technology?<br/>
+      <select id="q5"><option value="0">Select</option><option value="2">Strongly Agree</option><option value="1">Somewhat</option><option value="0">Not Really</option></select></label></div>
+      <div class="q"><label>6. Do you prefer social service, counseling or public administration?<br/>
+      <select id="q6"><option value="0">Select</option><option value="2">Strongly Agree</option><option value="1">Somewhat</option><option value="0">Not Really</option></select></label></div>
+      <div class="form-actions"><button type="button" id="quiz-submit" class="btn">Get Recommendation</button></div>
+      <div id="quiz-result" class="result"></div>
+    </form>
+  </section>
+
+  <section id="roadmaps" class="container roadmaps">
+    <h2>Career Roadmaps</h2>
+    <p>Explore step-by-step roadmaps for popular careers.</p>
+    <div class="roadmap-grid">
+      <div class="card roadmap-card">
+        <h4>Engineer (Computer/Mechanical)</h4>
+        <ol>
+          <li>Complete 10th → Choose Science (MPC)</li>
+          <li>12th (MPC) with focus on Math, Physics</li>
+          <li>Prepare for engineering entrance (JEE/State)</li>
+          <li>Enroll in B.Tech → Internships → Job/PG</li>
+        </ol>
+      </div>
+      <div class="card roadmap-card">
+        <h4>Doctor (MBBS)</h4>
+        <ol>
+          <li>Choose Science (BiPC) after 10th</li>
+          <li>12th with Biology → NEET preparation</li>
+          <li>MBBS → Internship → Practice/Specialization</li>
+        </ol>
+      </div>
+      <div class="card roadmap-card">
+        <h4>Business / Commerce</h4>
+        <ol>
+          <li>Choose Commerce after 10th</li>
+          <li>12th (Commerce) → B.Com/BBM → CA/Management Courses</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="colleges" class="container colleges">
+    <h2>College Finder</h2>
+    <p>Select a stream to filter recommended colleges.</p>
+    <div class="filter">
+      <select id="college-stream">
+        <option value="all">-- Select Stream --</option>
+        <option value="science">Science</option>
+        <option value="commerce">Commerce</option>
+        <option value="arts">Arts</option>
+      </select>
+    </div>
+    <div id="college-list" class="college-list">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <section id="contact" class="container contact">
+    <h2>Contact & Counseling</h2>
+    <p>For counseling sessions or partnerships, email: <a href="mailto:prasadchinnari2@gmail.com">prasadchinnari2@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; 2025 EduScope — Developed by Chinnari Durga Prasad</p>
+    <p>Follow: <a href="#">GitHub</a> • <a href="#">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
